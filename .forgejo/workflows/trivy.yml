@@ -21,6 +21,6 @@ jobs:
         # the action's setup-trivy chain checks out github.com repos and calls the
         # GitHub REST API with the Forgejo token, which fails ("Bad credentials")
         # on a self-hosted Forgejo runner.
-        uses: docker://aquasec/trivy:0.76.2@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb
+        uses: docker://aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36
         with:
           args: fs --scanners vuln,secret --exit-code 1 --severity CRITICAL,HIGH --no-progress .
