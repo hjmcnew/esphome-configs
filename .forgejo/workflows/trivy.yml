@@ -15,7 +15,7 @@ jobs:
   trivy:
     runs-on: ubuntu-latest
     steps:
-      - uses: https://code.forgejo.org/actions/checkout@v7
+      - uses: https://code.forgejo.org/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: Run Trivy vulnerability scanner
         # Run trivy directly as a container instead of aquasecurity/trivy-action:
         # the action's setup-trivy chain checks out github.com repos and calls the
